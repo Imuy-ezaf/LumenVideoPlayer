@@ -1,4 +1,4 @@
-<img width="1182" height="752" alt="image" src="https://github.com/user-attachments/assets/84af8560-c0bd-40e2-981f-7a80f5e33024" />
+
 # Lumen
 
 A fast, lightweight desktop video player built with **Rust**, **libmpv**, and **egui** — featuring a frosted-glass dark UI, playlists, subtitles, and A-B looping.
@@ -7,7 +7,7 @@ A fast, lightweight desktop video player built with **Rust**, **libmpv**, and **
 
 ## Features
 
-- **Frosted-glass dark UI** with dynamic window title and always-on-top mode (`T`)
+- **Dynamic window title and always-on-top mode (`T`)
 - **Open anything**: files, folders, URLs/streams, and drag-and-drop
 - **Playlist management**: search, shuffle, repeat, and reorder items (Move up / Move down)
 - **Audio & subtitles**: track selection menus, external subtitles, and delay reset shortcuts (`Ctrl+G` / `Ctrl+H`)
@@ -19,6 +19,9 @@ A fast, lightweight desktop video player built with **Rust**, **libmpv**, and **
 - **Extras**: speed control (`[` / `]`), frame stepping (`,` / `.`), A-B loop (`L`), and screenshots (`F12`)
 
 Press `F1` inside Lumen to view all keyboard shortcuts.
+
+<img width="1182" height="752" alt="image" src="https://github.com/user-attachments/assets/84af8560-c0bd-40e2-981f-7a80f5e33024" />
+
 
 ## Install on Windows
 
