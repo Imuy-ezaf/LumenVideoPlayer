@@ -1,3 +1,4 @@
+<img width="1182" height="752" alt="image" src="https://github.com/user-attachments/assets/84af8560-c0bd-40e2-981f-7a80f5e33024" />
 # Lumen
 
 A fast, lightweight desktop video player built with **Rust**, **libmpv**, and **egui** — featuring a frosted-glass dark UI, playlists, subtitles, and A-B looping.
